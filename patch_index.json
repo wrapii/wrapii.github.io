@@ -4,1379 +4,1379 @@
         {
             "crc_xxhashct": 2222011519,
             "filesize": 10027867,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/video/launcher_video.zip",
             "rule_file": "loader.video"
         },
         {
             "crc_xxhashct": 2094118969,
             "filesize": 130864493,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "launcher.apk",
             "rule_file": "android.site"
         },
         {
             "crc_xxhashct": 1148158382,
             "filesize": 1213519,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/BugFix.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 515393440,
             "filesize": 5516,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/BugFix.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 533382857,
             "filesize": 17444806,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Characters.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 979916109,
             "filesize": 29063,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Characters.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3507483586,
             "filesize": 3124306,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_Autumn.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 121128883,
             "filesize": 16339,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_Autumn.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1942783431,
             "filesize": 13216418,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_Casino.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 833666223,
             "filesize": 40937,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_Casino.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2236693690,
             "filesize": 4466034,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_CraneDriver.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2817181640,
             "filesize": 12481,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_CraneDriver.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 337549430,
             "filesize": 5296163,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_PVP.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 872997120,
             "filesize": 21625,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_PVP.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 57953842,
             "filesize": 3302775,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_PortJob.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2244871131,
             "filesize": 8878,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_PortJob.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3162122927,
             "filesize": 346934,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_Railroad.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1405011342,
             "filesize": 904,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/DLC_Railroad.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3834122928,
             "filesize": 704072,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP23_tfs.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2672150840,
             "filesize": 2062,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP23_tfs.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2825909317,
             "filesize": 734633,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP27.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2645257273,
             "filesize": 3811,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP27.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3924698857,
             "filesize": 530698,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP28.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3291585542,
             "filesize": 2484,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP28.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1921017145,
             "filesize": 484665,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP29.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 400010895,
             "filesize": 2198,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP29.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1427569812,
             "filesize": 765857,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP30.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 480372126,
             "filesize": 4965,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_BP30.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4216985932,
             "filesize": 187693,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Black_Friday.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2704363244,
             "filesize": 477,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Black_Friday.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2927742760,
             "filesize": 7521394,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Cyberfarm.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2126723188,
             "filesize": 19486,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Cyberfarm.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2995335758,
             "filesize": 534629,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Grom.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1852330529,
             "filesize": 2003,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Grom.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1441653488,
             "filesize": 9496484,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_H25.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1629820607,
             "filesize": 19095,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_H25.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4129289299,
             "filesize": 13208508,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Halloween26.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2204385516,
             "filesize": 37491,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Halloween26.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2794024941,
             "filesize": 11589056,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_NY26.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1450525473,
             "filesize": 31123,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_NY26.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4247883245,
             "filesize": 2225352,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest1.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2828616458,
             "filesize": 5079,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest1.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2042334208,
             "filesize": 11096872,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest2.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2347177275,
             "filesize": 33119,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest2.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 340271289,
             "filesize": 330626,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest3.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2560479852,
             "filesize": 3280,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest3.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1228443031,
             "filesize": 112855,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest4.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2523550223,
             "filesize": 463,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest4.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1855077826,
             "filesize": 167546,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest5.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3198128268,
             "filesize": 2211,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest5.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1429533499,
             "filesize": 263510,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest7.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4139314815,
             "filesize": 1158,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Quest7.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1271309554,
             "filesize": 192981,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season1.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3712791297,
             "filesize": 679,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season1.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3760317675,
             "filesize": 1036058,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season4.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 941001188,
             "filesize": 2957,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season4.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 61434757,
             "filesize": 1107929,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season5.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2764086379,
             "filesize": 3896,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season5.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4204973722,
             "filesize": 1231875,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season6.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 790147896,
             "filesize": 4842,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Season6.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2170326461,
             "filesize": 1175258,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Valentin26.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2839361096,
             "filesize": 1802,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_Valentin26.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1640672666,
             "filesize": 79807,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_World_Cup.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 653949664,
             "filesize": 701,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_World_Cup.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2591692988,
             "filesize": 16423827,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_ny27.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4182719786,
             "filesize": 53552,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Event_ny27.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3734793357,
             "filesize": 4378913,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Gun_store.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1849127352,
             "filesize": 9530,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Gun_store.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 479748358,
             "filesize": 33405309,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Interiors.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2620839784,
             "filesize": 12954,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Interiors.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2045959509,
             "filesize": 34544067,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Level_Garel.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 418359145,
             "filesize": 69919,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Level_Garel.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3164643299,
             "filesize": 106439293,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Roads3-0.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3944876305,
             "filesize": 728413,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Roads3-0.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 83296196,
             "filesize": 670614,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/SDL_foliage_SD.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2185936194,
             "filesize": 4921,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/SDL_foliage_SD.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4151147992,
             "filesize": 80081883,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Season_winter26.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3408057097,
             "filesize": 263223,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/Season_winter26.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3451447395,
             "filesize": 21695811,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_bp_events.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4078699832,
             "filesize": 61182,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_bp_events.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1201499778,
             "filesize": 153075288,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_01.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2288100565,
             "filesize": 1294266,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_01.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1710802065,
             "filesize": 52293183,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_02.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4029959476,
             "filesize": 148395,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_02.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1052978390,
             "filesize": 35763340,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_LOD_01.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3642276997,
             "filesize": 171604,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_LOD_01.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2321316061,
             "filesize": 13739681,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_acc_01.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2659296197,
             "filesize": 98216,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_acc_01.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 158291545,
             "filesize": 2316557,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_cars_winter.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1567506259,
             "filesize": 7904,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_cars_winter.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 961628316,
             "filesize": 246444,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_generic.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1444315346,
             "filesize": 14557,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_generic.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1749804050,
             "filesize": 95488706,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_interiors.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4102739393,
             "filesize": 337266,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_interiors.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2311781028,
             "filesize": 732726,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_legacy_smp.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 157376974,
             "filesize": 28840,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_legacy_smp.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 654344839,
             "filesize": 95629790,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_main.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4017765335,
             "filesize": 952067,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_main.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 207611481,
             "filesize": 18727177,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_mobile.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 417927053,
             "filesize": 333298,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_mobile.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3009868669,
             "filesize": 9802266,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_patent.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2260445338,
             "filesize": 66067,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_patent.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 122599378,
             "filesize": 15339808,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_racetrack.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2645607352,
             "filesize": 50607,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_racetrack.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3192510522,
             "filesize": 127620480,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_skins_01.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1021258415,
             "filesize": 496740,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_skins_01.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1386665995,
             "filesize": 1405516,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_txd.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3179799611,
             "filesize": 27002,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_txd.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 1994961113,
             "filesize": 26426508,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_uzniy.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3906600377,
             "filesize": 66967,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_uzniy.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 217027365,
             "filesize": 1818190,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/event_9may_25.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 4214473871,
             "filesize": 2956,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/event_9may_25.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 158373523,
             "filesize": 355502570,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/gui_textures.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3691862424,
             "filesize": 658896,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/gui_textures.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 3646755074,
             "filesize": 105530015,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/gui_textures2.astc.bpc",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2947390095,
             "filesize": 489967,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/gui_textures2.astc.bpc.tmb",
             "rule_file": "astc"
         },
         {
             "crc_xxhashct": 2741417374,
             "filesize": 118041168,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "audio/audiostream/streams.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 358667233,
             "filesize": 7459573,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "audio/samples/GENERIC.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1599705681,
             "filesize": 220690,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "audio/samples/STEPS.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3015100814,
             "filesize": 60881542,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "audio/samples/VEHICLE.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 916406134,
             "filesize": 7598684,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "common.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3401147800,
             "filesize": 4878204,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "gui.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4195013038,
             "filesize": 516244,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "jsons/client-jsons.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1272244290,
             "filesize": 478030,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "jsons/en/client-jsons.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 817616989,
             "filesize": 481797,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "jsons/pt-br/client-jsons.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1131661486,
             "filesize": 3669799,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/BugFix.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4113497530,
             "filesize": 181140,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/DLC_Autumn.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1946523242,
             "filesize": 4059166,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/DLC_Casino.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3722253234,
             "filesize": 3138806,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/DLC_CraneDriver.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 467948879,
             "filesize": 3944634,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/DLC_PVP.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3351875970,
             "filesize": 7101779,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/DLC_PortJob.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4188213243,
             "filesize": 489993,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/DLC_Railroad.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1716825697,
             "filesize": 886244,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_9may26.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 478040658,
             "filesize": 510228,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_BP23_tfs.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3318008617,
             "filesize": 507571,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_BP27.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1826664856,
             "filesize": 393524,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_BP28.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 567021629,
             "filesize": 341520,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_BP29.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 15495199,
             "filesize": 506983,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_BP30.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1153109698,
             "filesize": 94593,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Black_Friday.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1698082136,
             "filesize": 8296082,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Cyberfarm.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1204337114,
             "filesize": 280108,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Grom.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3638220487,
             "filesize": 16576082,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_H25.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 318670690,
             "filesize": 2443181,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_H25_Old.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2690993559,
             "filesize": 13197490,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Halloween26.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3170714992,
             "filesize": 22426508,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_NY26.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4247624318,
             "filesize": 12690433,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_NY26_Old.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4238395844,
             "filesize": 2729331,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest1.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3053869366,
             "filesize": 21404242,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest2.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1498096188,
             "filesize": 514665,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest3.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2636821534,
             "filesize": 46674,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest4.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3443911712,
             "filesize": 473723,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest5.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 292578843,
             "filesize": 322797,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest7.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1325428968,
             "filesize": 35728,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Quest_Port_Old.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1435579386,
             "filesize": 91423,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Season1.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 51316660,
             "filesize": 6759320,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Season4.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 830096228,
             "filesize": 790728,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Season5.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 410681264,
             "filesize": 646481,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Season6.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2525488005,
             "filesize": 2123332,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Valentin26.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4057647155,
             "filesize": 20057,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_Valentin26_Old.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 790239103,
             "filesize": 76104,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_World_Cup.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1860439044,
             "filesize": 11080804,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Event_ny27.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 543717660,
             "filesize": 908,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/FTUE.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 818768991,
             "filesize": 3085934,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Gun_store.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2039336112,
             "filesize": 4606679,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Interiors.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2092779267,
             "filesize": 93477613,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Level_Garel.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1142078844,
             "filesize": 4209220,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Level_Garel_New.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 99021357,
             "filesize": 3220843,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Revert_NY26.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2122585307,
             "filesize": 227104278,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Roads3-0.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2063534441,
             "filesize": 2640568,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/SDL_foliage_SD.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3252577720,
             "filesize": 18217174,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/Season_winter26.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 898906929,
             "filesize": 10288259,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_accessories_01.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1182812241,
             "filesize": 4895724,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_anim.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2435680738,
             "filesize": 12513253,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_bp_events.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 705768926,
             "filesize": 37750176,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_collision.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 295209716,
             "filesize": 39108,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_common.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 49262411,
             "filesize": 84643428,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_hotfix.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2302736705,
             "filesize": 583373,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_legacy_smp.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 430993162,
             "filesize": 63916070,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_map_00.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1504022769,
             "filesize": 100399521,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_map_01.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 389091597,
             "filesize": 165875850,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_map_02.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1221991292,
             "filesize": 17389402,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_racetrack.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3024228243,
             "filesize": 138408537,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_skins_01.bpc",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2189069416,
             "filesize": 226146,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/accessories/img_event_item_9may.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 4022359529,
             "filesize": 173108,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/accessories/img_vinyl_9may.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 591776220,
             "filesize": 3975278,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/backgrounds/bg_start_screen.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1583237673,
             "filesize": 219628,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/pictures/img_100378.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 832384178,
             "filesize": 494179,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/pictures/img_case_event20.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 2634831081,
             "filesize": 483200,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/pictures/img_case_event21.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1344978968,
             "filesize": 105829,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/pictures/img_main_raceDerby.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 176990209,
             "filesize": 173849,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/pictures/img_raceDerby.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 3221157995,
             "filesize": 6027,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/images/pictures/logobrtashkent.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1009166077,
             "filesize": 116402389,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "resources/video/video.zip",
             "rule_file": "base"
         },
         {
             "crc_xxhashct": 1347421960,
             "filesize": 304551846,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "mesh/br_cars_01.bpc",
             "rule_file": "with.logo"
         },
         {
             "crc_xxhashct": 2849703245,
             "filesize": 125034463,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_cars_01.astc.bpc",
             "rule_file": "with.logo.astc"
         },
         {
             "crc_xxhashct": 4072978955,
             "filesize": 462140,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_cars_01.astc.bpc.tmb",
             "rule_file": "with.logo.astc"
         },
         {
             "crc_xxhashct": 1639376196,
             "filesize": 49746159,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_gui.astc.bpc",
             "rule_file": "with.logo.astc"
         },
         {
             "crc_xxhashct": 1189599909,
             "filesize": 366643,
-            "link": "files",
+            "link": "https://fastdl.saintrussia.com/files",
             "path": "textures/br_tex_gui.astc.bpc.tmb",
             "rule_file": "with.logo.astc"
         }
@@ -1389,6 +1389,6 @@
     "forced_download_site": false,
     "hash_commit": "38797_d93d7843_1798753009155",
     "ios_version": 0,
-    "link": "files",
+    "link": "https://fastdl.saintrussia.com/files",
     "patches": []
 }
