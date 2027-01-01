@@ -2,6 +2,7 @@
   "lines": {
     "1": {
       "index": "patch_index.json"
+      "cdn": "https://fastdl.saintrussia.com"
     }
   },
   "site_line": 1,
