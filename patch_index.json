@@ -2,13 +2,6 @@
     "android_version": 1643,
     "files": [
         {
-            "crc_xxhashct": 3235243563,
-            "filesize": 3060338,
-            "link": "https://wrapii.github.io/launcher.bpc",
-            "path": "launcher.bpc",
-            "rule_file": "loader.video"
-        },
-        {
             "crc_xxhashct": 2222011519,
             "filesize": 10027867,
             "link": "files",
